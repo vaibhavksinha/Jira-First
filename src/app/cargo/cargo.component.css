@@ -1,0 +1,15 @@
+.custom-tableContainer{
+    margin: 20px auto;
+    max-width: max-content;
+    overflow: auto;
+}
+
+.custom-table{
+    border-collapse: collapse;
+    padding: auto;
+    text-align: center;
+}
+
+.custom-table th td {
+    padding: 10px;
+}

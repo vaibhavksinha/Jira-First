@@ -1,0 +1,19 @@
+<div  class="custom-tableContainer">
+    <h2>Flights List</h2>
+    <table border="2" class="custom-table">
+      <tr>
+        <th>ID</th><th>Origin</th><th>Destination</th><th>Departure</th><th>Arrival</th><th>Actions</th>
+      </tr>
+      <tr *ngFor="let flight of flights">
+        <td>{{flight.flight_id}}</td>
+        <td>{{flight.origin}}</td>
+        <td>{{flight.destination}}</td>
+        <td>{{flight.departure_time}}</td>
+        <td>{{flight.arrival_time}}</td>
+        <td>
+          <button (click)="editFlight(flight)">Edit</button>
+          <button *ngIF="flight.flight_id" (click)="deleteFlight(flight.flight_id!)">Delete</button>
+        </td>
+      </tr>
+    </table>
+  </div>

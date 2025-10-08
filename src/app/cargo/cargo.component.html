@@ -1,0 +1,20 @@
+<div class="custom-tableContainer">
+    <h2>Cargo List</h2>
+    <table border="2" class="custom-table ">
+      <tr>
+        <th>ID</th><th>Description</th><th>Weight</th><th>Sender</th><th>Receiver</th><th>Actions</th>
+      </tr>
+      <tr *ngFor="let cargo of cargos">
+        <td>{{cargo.cargo_id}}</td>
+        <td>{{cargo.description}}</td>
+        <td>{{cargo.weight}}</td>
+        <td>{{cargo.sender}}</td>
+        <td>{{cargo.receiver}}</td>
+        <td>
+          <button (click)="editCargo(cargo)">Edit</button>
+          <button *ngIF="cargo.cargo_id" (click)="deleteCargo(cargo.cargo_id!)">Delete</button>
+        </td>
+      </tr>
+    </table>
+  </div>
+  
